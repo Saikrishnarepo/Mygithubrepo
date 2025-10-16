@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>GitApp_fulfiller</description>
+        <elevated_privilege>false</elevated_privilege>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_804067_mygithu_1.gitapp_fulfiller</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>gitapp_fulfiller</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-16 11:55:03</sys_created_on>
+        <sys_id>bfff753a5320321062e479a0a0490e1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_804067_mygithu_1.gitapp_fulfiller</sys_name>
+        <sys_package display_value="MygithubRepoApp" source="x_804067_mygithu_1">afff353a5320321062e479a0a0490eab</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="MygithubRepoApp">afff353a5320321062e479a0a0490eab</sys_scope>
+        <sys_update_name>sys_user_role_bfff753a5320321062e479a0a0490e1b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-16 11:55:03</sys_updated_on>
+    </sys_user_role>
+</record_update>
